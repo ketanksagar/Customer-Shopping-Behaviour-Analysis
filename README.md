@@ -1,4 +1,4 @@
-👨‍💻 Customer Behavior Data Analysis
+## 👨‍💻 Customer Behavior Data Analysis
 
 📌 Project Overview
 
@@ -73,9 +73,9 @@ Improve subscription benefits to increase customer retention
 📁 Project Structure
 
 Python Notebook → Data cleaning & feature engineering
-SQL File → Business queries and analysis
-Power BI Dashboard → Visualization
-README → Project documentation
+SQL File -> Business queries and analysis
+Power BI Dashboard -> Visualization
+README -> Project documentation
 
 💬 Final Note
 
